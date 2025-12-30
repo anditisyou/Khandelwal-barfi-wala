@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khandelwal Barfi Wala | Since 1899</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="splash-logo">
+                <img src="images/logo.png" alt="Khandelwal Barfi Wala Logo" width="120" height="120">
+                <div class="splash-text">Khandelwal Barfi Wala</div>
+                <div class="splash-subtext">Since 1899</div>
+            </div>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                
+                <div class="logo-text">Khandelwal Barfi Wala</div>
+                <div class="logo-subtext">Since 1899</div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Our Sweets</a></li>
+                    <li><a href="#about">Our Legacy</a></li>
+                    <li><a href="#contact">Visit Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Serving Taste & Trust Since 1899</h1>
+                <p class="hero-subtitle">A Legacy of Purity & Craftsmanship</p>
+                <p class="hero-description">
+                    For Six generations, our family has perfected the art of Indian sweet-making. 
+                    From traditional milk sweets like Barfi and Kalakand to dry fruit specialties and savory namkeen, 
+                    we create over 50 varieties of confections using time-honored recipes and the finest ingredients.
+                </p>
+                <p class="hero-tagline">
+                    Offering 50+ varieties of traditional Indian sweets, fresh namkeen, festive specials, 
+                    and snacks made with pure ingredients and authentic recipes.
+                </p>
+                <a href="#products" class="hero-cta">Explore Our Sweets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Signature Confections</h2>
+            <p class="section-subtitle">Handcrafted using traditional methods and the purest ingredients, each sweet tells a story of heritage and passion.</p>
+            
+            <div class="categories">
+                <button class="category-btn active" data-category="all">All Sweets</button>
+                <button class="category-btn" data-category="milk">Milk Sweets</button>
+                <button class="category-btn" data-category="dryfruit">Dry Fruit Sweets</button>
+                <button class="category-btn" data-category="traditional">Traditional Sweets</button>
+                <button class="category-btn" data-category="namkeen">Namkeen</button>
+                <button class="category-btn" data-category="festival">Festival Specials</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="about-title">Six Generations of Sweet Craft</h2>
+                <p class="about-text">
+                    Founded in 1899 by Shri Gadar Mal Khandelwal, our sweet shop began as a small kitchen in the heart of old Aligarh. 
+                    What started as a humble endeavor to bring joy through sweets has now become a legacy spanning 125 years.
+                </p>
+                <p class="about-text">
+                    Today, under the guidance of the sixth-generation heir, we continue to uphold the same values of purity, 
+                    quality, and authenticity that have been our hallmark since inception. Each sweet is still prepared with 
+                    the same meticulous care as it was a century ago.
+                </p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">1899</div>
+                        <p class="timeline-text">Shri Gadar Mal Khandelwal establishes the first shop in Shamshad Market, Aligarh</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">1947</div>
+                        <p class="timeline-text">Our sweets become part of independence celebration feasts across Aligarh</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">1985</div>
+                        <p class="timeline-text">Excellence in traditional sweet-making by wining title of Soanpapdi chief.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <p class="timeline-text">Sixth generation takes the helm, blending tradition with modern presentation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-img"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Visit Our Heritage Store</h2>
+            <p class="section-subtitle">Experience the aroma, taste the tradition, and witness the craftsmanship firsthand at our century-old store.</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Find Us Here</h3>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Our Historic Store</h4>
+                            <p>Shamshad Market, Gokula Ka Chauraha, Aligarh, 202002</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Monday - Sunday: 8:00 AM - 10:00 PM<br>Open on all festivals</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+91 8218301095, +91 7906511642<br>Instagram - khandelwal_barfi_wala_</p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/917906511642" class="whatsapp-cta" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order Now on WhatsApp
+                    </a>
+                </div>
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3620.950327223829!2d78.067658575067!3d27.90999447913669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974a4f99c269635%3A0x7d29fb29f970d4b3!2sKHANDELWAL%20BARFI%20WALA!5e0!3m2!1sen!2sin!4v1734432000000"
+                            width="100%"
+                            height="400"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <div class="logo-text" style="color: var(--color-light); margin-bottom: 10px;">Khandelwal Barfi Wala</div>
+                    <div class="logo-subtext" style="color: var(--color-gold);">Since 1899</div>
+                    <p style="margin-top: 20px; color: #aaa; max-width: 300px;">
+                        Preserving tradition, crafting sweetness, and serving happiness for over a century.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Our Sweets</a></li>
+                        <li><a href="#about">Our Legacy</a></li>
+                        <li><a href="#contact">Visit Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#products">Milk Sweets</a></li>
+                        <li><a href="#products">Dry Fruit Sweets</a></li>
+                        <li><a href="#products">Traditional Sweets</a></li>
+                        <li><a href="#products">Namkeen & Savouries</a></li>
+                        <li><a href="#products">Festival Specials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Connect With Us</h4>
+                    <ul>
+                        <li><a href="https://share.google/v63KgXazdf92RTzxB"><i class="fab fa-instagram" style="margin-right: 8px;"></i> Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Khandelwal Barfi Wala. All rights reserved. | Crafted with tradition since 1899</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
